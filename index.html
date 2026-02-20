@@ -31,12 +31,13 @@
             align-items: center;
             background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
             overflow-x: hidden;
+            padding: 40px 0;
         }
 
         .container {
             width: 100%;
             max-width: 450px;
-            padding: 40px 20px;
+            padding: 0 20px;
             text-align: center;
             z-index: 1;
         }
@@ -88,16 +89,27 @@
             font-weight: 300;
         }
 
+        .category-title {
+            text-align: left;
+            font-size: 12px;
+            font-weight: 800;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 25px 0 12px 5px;
+            opacity: 0.8;
+        }
+
         .links {
             display: flex;
             flex-direction: column;
-            gap: 12px;
+            gap: 10px;
         }
 
         .link-item {
             background: rgba(255, 255, 255, 0.03);
             border: 1px solid var(--border);
-            padding: 16px;
+            padding: 14px 18px;
             border-radius: 18px;
             text-decoration: none;
             color: white;
@@ -111,9 +123,9 @@
         }
 
         .link-item i {
-            font-size: 20px;
-            width: 30px;
-            margin-right: 15px;
+            font-size: 18px;
+            width: 25px;
+            margin-right: 12px;
             color: var(--primary);
             text-align: center;
         }
@@ -130,7 +142,7 @@
         }
 
         .link-item span {
-            font-size: 14px;
+            font-size: 13px;
             opacity: 0.7;
             font-weight: 400;
             margin-left: auto;
@@ -160,27 +172,39 @@
             <h1>Aditya Gunawan</h1>
             <p class="bio">Tech Enthusiast 💻</p>
 
+            <!-- CATEGORY: CONTENT CREATOR -->
+            <div class="category-title">Content Creator</div>
             <div class="links">
-                <a href="https://t.me/adityagnwan" target="_blank" class="link-item">
-                    <i class="fab fa-telegram"></i> Telegram <span>@adityagnwan</span>
-                </a>
-                <a href="https://discord.com/users/adityagnwan" target="_blank" class="link-item">
-                    <i class="fab fa-discord"></i> Discord <span>@adityagnwan</span>
-                </a>
-                <a href="https://www.youtube.com/@agn_tech" target="_blank" class="link-item">
-                    <i class="fab fa-youtube"></i> YouTube <span>agn_tech</span>
-                </a>
                 <a href="https://www.tiktok.com/@adityagnwann" target="_blank" class="link-item">
                     <i class="fab fa-tiktok"></i> Tik Tok <span>@adityagnwann</span>
-                </a>
-                <a href="https://huggingface.co/spaces/adityagnwan/LessugarCompress" target="_blank" class="link-item">
-                    <i class="fas fa-robot"></i> Hugging Face <span>LessugarCompress</span>
                 </a>
                 <a href="https://www.facebook.com/adityagnwan/" target="_blank" class="link-item">
                     <i class="fab fa-facebook"></i> Facebook <span>Aditya Gunawan</span>
                 </a>
-                <a href="mailto:adityagnwan@gmail.com" class="link-item">
-                    <i class="fas fa-envelope"></i> Email <span>adityagnwan@gmail.com</span>
+                <a href="https://www.youtube.com/@agn_tech" target="_blank" class="link-item">
+                    <i class="fab fa-youtube"></i> YouTube <span>agn_tech</span>
+                </a>
+            </div>
+
+            <!-- CATEGORY: PROJECT -->
+            <div class="category-title">Project</div>
+            <div class="links">
+                <a href="https://huggingface.co/spaces/adityagnwan/LessugarCompress" target="_blank" class="link-item">
+                    <i class="fas fa-robot"></i> Hugging Face <span>LessugarCompress</span>
+                </a>
+            </div>
+
+            <!-- CATEGORY: CONTACT ME -->
+            <div class="category-title">Contact Me</div>
+            <div class="links">
+                <a href="https://discord.com/users/adityagnwan" target="_blank" class="link-item">
+                    <i class="fab fa-discord"></i> Discord <span>@adityagnwan</span>
+                </a>
+                <a href="https://t.me/adityagnwan" target="_blank" class="link-item">
+                    <i class="fab fa-telegram"></i> Telegram <span>@adityagnwan</span>
+                </a>
+                <a href="mailto:adityagnwan@proton.me" class="link-item">
+                    <i class="fas fa-envelope"></i> Email <span>adityagnwan@proton.me</span>
                 </a>
             </div>
         </div>
