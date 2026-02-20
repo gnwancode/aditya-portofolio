@@ -98,6 +98,9 @@
             letter-spacing: 2px;
             margin: 25px 0 12px 5px;
             opacity: 0.8;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
         }
 
         .links {
@@ -148,6 +151,37 @@
             margin-left: auto;
         }
 
+        /* TOGGLE STYLES */
+        .toggle-btn {
+            cursor: pointer;
+            padding: 5px 10px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            font-size: 10px;
+            transition: 0.3s;
+        }
+        
+        .toggle-btn:hover {
+            background: var(--primary);
+            color: black;
+        }
+
+        .hidden-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease-out, opacity 0.3s;
+            opacity: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .show-content {
+            max-height: 500px;
+            opacity: 1;
+            margin-top: 10px;
+        }
+
         .footer {
             margin-top: 40px;
             font-size: 11px;
@@ -194,9 +228,12 @@
                 </a>
             </div>
 
-            <!-- CATEGORY: CONTACT ME -->
-            <div class="category-title">Contact Me</div>
-            <div class="links">
+            <!-- CATEGORY: CONTACT ME (WITH TOGGLE) -->
+            <div class="category-title">
+                Contact Me 
+                <div class="toggle-btn" onclick="toggleContact()">Click to Show</div>
+            </div>
+            <div id="contactContent" class="hidden-content">
                 <a href="https://discord.com/users/adityagnwan" target="_blank" class="link-item">
                     <i class="fab fa-discord"></i> Discord <span>@adityagnwan</span>
                 </a>
@@ -211,5 +248,20 @@
 
         <p class="footer">Evolved with <span>Lessugar AI</span> 🍬</p>
     </div>
+
+    <script>
+        function toggleContact() {
+            const content = document.getElementById('contactContent');
+            const btn = document.querySelector('.toggle-btn');
+            
+            if (content.classList.contains('show-content')) {
+                content.classList.remove('show-content');
+                btn.innerText = 'Click to Show';
+            } else {
+                content.classList.add('show-content');
+                btn.innerText = 'Click to Hide';
+            }
+        }
+    </script>
 </body>
 </html>
