@@ -206,9 +206,26 @@
             <h1>Aditya Gunawan</h1>
             <p class="bio">Tech Enthusiast 💻</p>
 
-            <!-- CATEGORY: CONTENT CREATOR -->
-            <div class="category-title">Content Creator</div>
+            <!-- CATEGORY: PROJECT (HIGHLIGHTED) -->
+            <div class="category-title">Project</div>
             <div class="links">
+                <a href="https://huggingface.co/spaces/adityagnwan/Lessugar-Tarot" target="_blank" class="link-item">
+                    <i class="fas fa-magic"></i> Lessugar Mystic Tarot <span>AI Reader</span>
+                </a>
+                <a href="https://huggingface.co/spaces/adityagnwan/lessugar_investment" target="_blank" class="link-item">
+                    <i class="fas fa-chart-line"></i> Investment Tracker <span>Real-time</span>
+                </a>
+                <a href="https://huggingface.co/spaces/adityagnwan/LessugarCompress" target="_blank" class="link-item">
+                    <i class="fas fa-file-archive"></i> Media Compressor <span>AI Tool</span>
+                </a>
+            </div>
+
+            <!-- CATEGORY: CONTENT CREATOR (HIDDEN BY DEFAULT) -->
+            <div class="category-title">
+                Content Creator
+                <div class="toggle-btn" onclick="toggleSection('creatorContent', this)">Click to Show</div>
+            </div>
+            <div id="creatorContent" class="hidden-content">
                 <a href="https://www.tiktok.com/@adityagnwann" target="_blank" class="link-item">
                     <i class="fab fa-tiktok"></i> Tik Tok <span>@adityagnwann</span>
                 </a>
@@ -220,21 +237,10 @@
                 </a>
             </div>
 
-            <!-- CATEGORY: PROJECT -->
-            <div class="category-title">Project</div>
-            <div class="links">
-                <a href="https://huggingface.co/spaces/adityagnwan/lessugar_investment" target="_blank" class="link-item">
-                    <i class="fas fa-chart-line"></i> Investment Tracker <span>Real-time</span>
-                </a>
-                <a href="https://huggingface.co/spaces/adityagnwan/LessugarCompress" target="_blank" class="link-item">
-                    <i class="fas fa-file-archive"></i> Media Compressor <span>AI Tool</span>
-                </a>
-            </div>
-
-            <!-- CATEGORY: CONTACT ME (WITH TOGGLE) -->
+            <!-- CATEGORY: CONTACT ME (HIDDEN BY DEFAULT) -->
             <div class="category-title">
                 Contact Me 
-                <div class="toggle-btn" onclick="toggleContact()">Click to Show</div>
+                <div class="toggle-btn" onclick="toggleSection('contactContent', this)">Click to Show</div>
             </div>
             <div id="contactContent" class="hidden-content">
                 <a href="https://discord.com/users/adityagnwan" target="_blank" class="link-item">
@@ -253,9 +259,8 @@
     </div>
 
     <script>
-        function toggleContact() {
-            const content = document.getElementById('contactContent');
-            const btn = document.querySelector('.toggle-btn');
+        function toggleSection(id, btn) {
+            const content = document.getElementById(id);
             
             if (content.classList.contains('show-content')) {
                 content.classList.remove('show-content');
