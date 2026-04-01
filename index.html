@@ -1,289 +1,195 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aditya Gunawan | Portofolio</title>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2ZWZR9XLT4"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-2ZWZR9XLT4');
-    </script>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <!-- Font Awesome for Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <style>
-        :root {
-            --primary: #f59e0b; /* Amber 500 */
-            --bg: #0f172a; /* Slate 900 */
-            --glass: rgba(255, 255, 255, 0.05);
-            --border: rgba(255, 255, 255, 0.1);
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Outfit', sans-serif;
-        }
-
-        body {
-            background-color: var(--bg);
-            color: white;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-            overflow-x: hidden;
-            padding: 40px 0;
-        }
-
-        .container {
-            width: 100%;
-            max-width: 450px;
-            padding: 0 20px;
-            text-align: center;
-            z-index: 1;
-        }
-
-        .glow {
-            position: absolute;
-            width: 300px;
-            height: 300px;
-            background: radial-gradient(circle, rgba(245, 158, 11, 0.15) 0%, transparent 70%);
-            filter: blur(50px);
-            z-index: 0;
-        }
-
-        .profile-card {
-            background: var(--glass);
-            backdrop-filter: blur(15px);
-            border: 1px solid var(--border);
-            padding: 40px 30px;
-            border-radius: 35px;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
-            animation: fadeIn 1s ease-out;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .avatar {
-            width: 110px;
-            height: 110px;
-            border-radius: 50%;
-            border: 3px solid var(--primary);
-            margin-bottom: 20px;
-            box-shadow: 0 0 30px rgba(245, 158, 11, 0.2);
-        }
-
-        h1 {
-            font-size: 28px;
-            font-weight: 800;
-            margin-bottom: 5px;
-            letter-spacing: -0.5px;
-        }
-
-        .bio {
-            color: #94a3b8;
-            font-size: 16px;
-            margin-bottom: 30px;
-            font-weight: 300;
-        }
-
-        .category-title {
-            text-align: left;
-            font-size: 12px;
-            font-weight: 800;
-            color: var(--primary);
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            margin: 25px 0 12px 5px;
-            opacity: 0.8;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .links {
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        .link-item {
-            background: rgba(255, 255, 255, 0.03);
-            border: 1px solid var(--border);
-            padding: 14px 18px;
-            border-radius: 18px;
-            text-decoration: none;
-            color: white;
-            font-weight: 600;
-            display: flex;
-            align-items: center;
-            justify-content: flex-start;
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-            position: relative;
-            overflow: hidden;
-        }
-
-        .link-item i {
-            font-size: 18px;
-            width: 25px;
-            margin-right: 12px;
-            color: var(--primary);
-            text-align: center;
-        }
-
-        .link-item:hover {
-            background: var(--primary);
-            color: #000;
-            transform: scale(1.02);
-            border-color: transparent;
-        }
-
-        .link-item:hover i {
-            color: #000;
-        }
-
-        .link-item span {
-            font-size: 13px;
-            opacity: 0.7;
-            font-weight: 400;
-            margin-left: auto;
-        }
-
-        /* TOGGLE STYLES */
-        .toggle-btn {
-            cursor: pointer;
-            padding: 5px 10px;
-            background: rgba(255, 255, 255, 0.05);
-            border-radius: 10px;
-            font-size: 10px;
-            transition: 0.3s;
-        }
-        
-        .toggle-btn:hover {
-            background: var(--primary);
-            color: black;
-        }
-
-        .hidden-content {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.5s ease-out, opacity 0.3s;
-            opacity: 0;
-            display: flex;
-            flex-direction: column;
-            gap: 10px;
-        }
-
-        .show-content {
-            max-height: 500px;
-            opacity: 1;
-            margin-top: 10px;
-        }
-
-        .footer {
-            margin-top: 40px;
-            font-size: 11px;
-            color: #475569;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-        }
-
-        .footer span {
-            color: var(--primary);
-            font-weight: 600;
-        }
-    </style>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Aditya Gunawan | Portofolio</title>
+ <!-- Google tag (gtag.js) -->
+ <script async src="https://www.googletagmanager.com/gtag/js?id=G-2ZWZR9XLT4"></script>
+ <script>
+ window.dataLayer = window.dataLayer || [];
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Date());
+ gtag('config', 'G-2ZWZR9XLT4');
+ </script>
+ <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+ <!-- Font Awesome for Icons -->
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+ <style>
+ :root {
+   --primary: #f59e0b; /* Amber 500 */
+   --bg: #0f172a; /* Slate 900 */
+   --glass: rgba(255, 255, 255, 0.05);
+   --border: rgba(255, 255, 255, 0.1);
+ }
+ * {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+   font-family: 'Outfit', sans-serif;
+ }
+ body {
+   background-color: var(--bg);
+   color: white;
+   min-height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+   overflow-x: hidden;
+   padding: 40px 0;
+ }
+ .container {
+   width: 100%;
+   max-width: 450px;
+   padding: 0 20px;
+   text-align: center;
+   z-index: 1;
+ }
+ .glow {
+   position: absolute;
+   width: 300px;
+   height: 300px;
+   background: radial-gradient(circle, rgba(245, 158, 11, 0.15) 0%, transparent 70%);
+   filter: blur(50px);
+   z-index: 0;
+ }
+ .profile-card {
+   background: var(--glass);
+   backdrop-filter: blur(15px);
+   border: 1px solid var(--border);
+   padding: 40px 30px;
+   border-radius: 35px;
+   box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+   animation: fadeIn 1s ease-out;
+ }
+ @keyframes fadeIn {
+   from { opacity: 0; transform: translateY(20px); }
+   to { opacity: 1; transform: translateY(0); }
+ }
+ .avatar {
+   width: 110px;
+   height: 110px;
+   border-radius: 50%;
+   border: 3px solid var(--primary);
+   margin-bottom: 20px;
+   box-shadow: 0 0 30px rgba(245, 158, 11, 0.2);
+ }
+ h1 {
+   font-size: 28px;
+   font-weight: 800;
+   margin-bottom: 5px;
+   letter-spacing: -0.5px;
+ }
+ .bio {
+   color: #94a3b8;
+   font-size: 16px;
+   margin-bottom: 30px;
+   font-weight: 300;
+ }
+ .category-title {
+   text-align: left;
+   font-size: 12px;
+   font-weight: 800;
+   color: var(--primary);
+   text-transform: uppercase;
+   letter-spacing: 2px;
+   margin: 25px 0 12px 5px;
+   opacity: 0.8;
+ }
+ .links {
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+ }
+ .link-item {
+   background: rgba(255, 255, 255, 0.03);
+   border: 1px solid var(--border);
+   padding: 14px 18px;
+   border-radius: 18px;
+   text-decoration: none;
+   color: white;
+   font-weight: 600;
+   display: flex;
+   align-items: center;
+   justify-content: flex-start;
+   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+   position: relative;
+   overflow: hidden;
+ }
+ .link-item i {
+   font-size: 18px;
+   width: 25px;
+   margin-right: 12px;
+   color: var(--primary);
+   text-align: center;
+ }
+ .link-item:hover {
+   background: var(--primary);
+   color: #000;
+   transform: scale(1.02);
+   border-color: transparent;
+ }
+ .link-item:hover i {
+   color: #000;
+ }
+ .link-item span {
+   font-size: 13px;
+   opacity: 0.7;
+   font-weight: 400;
+   margin-left: auto;
+ }
+ .footer {
+   margin-top: 40px;
+   font-size: 11px;
+   color: #475569;
+   letter-spacing: 1px;
+   text-transform: uppercase;
+ }
+ .footer span {
+   color: var(--primary);
+   font-weight: 600;
+ }
+ </style>
 </head>
 <body>
-    <div class="glow" style="top: -10%; left: -10%;"></div>
-    <div class="glow" style="bottom: -10%; right: -10%;"></div>
+ <div class="glow" style="top: -10%; left: -10%;"></div>
+ <div class="glow" style="bottom: -10%; right: -10%;"></div>
+ <div class="container">
+   <div class="profile-card">
+     <img src="profile.jpg" alt="Aditya" class="avatar">
+     <h1>Aditya Gunawan</h1>
+     <p class="bio">Tech Enthusiast & Content Creator 💻🎥</p>
 
-    <div class="container">
-        <div class="profile-card">
-            <img src="profile.jpg" alt="Aditya" class="avatar">
-            <h1>Aditya Gunawan</h1>
-            <p class="bio">Tech Enthusiast 💻</p>
+     <!-- CATEGORY: SOCIAL MEDIA -->
+     <div class="category-title">Social Media</div>
+     <div class="links">
+       <a href="https://www.tiktok.com/@adityagnwann" target="_blank" class="link-item">
+         <i class="fab fa-tiktok"></i> TikTok <span>@adityagnwann</span>
+       </a>
+       <a href="https://www.facebook.com/adityagnwan/" target="_blank" class="link-item">
+         <i class="fab fa-facebook"></i> Facebook <span>Aditya Gunawan</span>
+       </a>
+       <a href="https://www.youtube.com/@agn_tech" target="_blank" class="link-item">
+         <i class="fab fa-youtube"></i> YouTube <span>agn_tech</span>
+       </a>
+     </div>
 
-            <!-- CATEGORY: PROJECT (HIGHLIGHTED) -->
-            <div class="category-title">Project</div>
-            <div class="links">
-                <a href="https://huggingface.co/spaces/adityagnwan/BaZi_Calculator" target="_blank" class="link-item">
-                    <i class="fas fa-yin-yang"></i> BaZi Calculator <span>Astrology</span>
-                </a>
-                <a href="https://huggingface.co/spaces/adityagnwan/test_personality" target="_blank" class="link-item">
-                    <i class="fas fa-brain"></i> Mind Scanner <span>AI Analysis</span>
-                </a>
-                <a href="https://huggingface.co/spaces/adityagnwan/Lessugar_TarotReader" target="_blank" class="link-item">
-                    <i class="fas fa-magic"></i> Lessugar Mystic Tarot <span>AI Reader</span>
-                </a>
-                <a href="https://huggingface.co/spaces/adityagnwan/lessugar_investment" target="_blank" class="link-item">
-                    <i class="fas fa-chart-line"></i> Investment Tracker <span>Real-time</span>
-                </a>
-                <a href="https://huggingface.co/spaces/adityagnwan/LessugarCompress" target="_blank" class="link-item">
-                    <i class="fas fa-file-archive"></i> Media Compressor <span>AI Tool</span>
-                </a>
-            </div>
-
-            <!-- CATEGORY: CONTENT CREATOR (HIDDEN BY DEFAULT) -->
-            <div class="category-title">
-                Content Creator
-                <div class="toggle-btn" onclick="toggleSection('creatorContent', this)">Click to Show</div>
-            </div>
-            <div id="creatorContent" class="hidden-content">
-                <a href="https://www.tiktok.com/@adityagnwann" target="_blank" class="link-item">
-                    <i class="fab fa-tiktok"></i> Tik Tok <span>@adityagnwann</span>
-                </a>
-                <a href="https://www.facebook.com/adityagnwan/" target="_blank" class="link-item">
-                    <i class="fab fa-facebook"></i> Facebook <span>Aditya Gunawan</span>
-                </a>
-                <a href="https://www.youtube.com/@agn_tech" target="_blank" class="link-item">
-                    <i class="fab fa-youtube"></i> YouTube <span>agn_tech</span>
-                </a>
-            </div>
-
-            <!-- CATEGORY: CONTACT ME (HIDDEN BY DEFAULT) -->
-            <div class="category-title">
-                Contact Me 
-                <div class="toggle-btn" onclick="toggleSection('contactContent', this)">Click to Show</div>
-            </div>
-            <div id="contactContent" class="hidden-content">
-                <a href="https://discord.com/users/adityagnwan" target="_blank" class="link-item">
-                    <i class="fab fa-discord"></i> Discord <span>@adityagnwan</span>
-                </a>
-                <a href="https://t.me/adityagnwan" target="_blank" class="link-item">
-                    <i class="fab fa-telegram"></i> Telegram <span>@adityagnwan</span>
-                </a>
-                <a href="mailto:adityagnwan@proton.me" class="link-item">
-                    <i class="fas fa-envelope"></i> Email <span>adityagnwan@proton.me</span>
-                </a>
-            </div>
-        </div>
-
-        <p class="footer">Evolved with <span>Lessugar AI</span> 🍬</p>
-    </div>
-
-    <script>
-        function toggleSection(id, btn) {
-            const content = document.getElementById(id);
-            
-            if (content.classList.contains('show-content')) {
-                content.classList.remove('show-content');
-                btn.innerText = 'Click to Show';
-            } else {
-                content.classList.add('show-content');
-                btn.innerText = 'Click to Hide';
-            }
-        }
-    </script>
+     <!-- CATEGORY: CONTACT -->
+     <div class="category-title">Contact</div>
+     <div class="links">
+       <a href="https://discord.com/users/adityagnwan" target="_blank" class="link-item">
+         <i class="fab fa-discord"></i> Discord <span>@adityagnwan</span>
+       </a>
+       <a href="https://t.me/adityagnwan" target="_blank" class="link-item">
+         <i class="fab fa-telegram"></i> Telegram <span>@adityagnwan</span>
+       </a>
+       <a href="mailto:adityagnwan@proton.me" class="link-item">
+         <i class="fas fa-envelope"></i> Email <span>adityagnwan@proton.me</span>
+       </a>
+     </div>
+   </div>
+   <p class="footer">Evolved with <span>Lessugar AI</span> 🍬</p>
+ </div>
 </body>
 </html>
